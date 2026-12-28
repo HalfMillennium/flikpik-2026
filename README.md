@@ -5,6 +5,10 @@ member keeps a personal *Want to Watch* list; when it's movie night, a group
 leader starts a decision session, everyone swipes Yay/Nay on the combined pool,
 and the first movie to a majority wins.
 
+**[Try it at flikpik.live](https://www.flikpik.live)**
+
+![The flikpik home page: "Every movie night needs a flikpik", with buttons to sign up or try it without an account](docs/images/screenshot.png)
+
 This is a ground-up rewrite of
 [nickdidio/Web-Programming-2021S](https://github.com/nickdidio/Web-Programming-2021S)
 (Express/Handlebars/MongoDB) rebuilt in **Next.js 15** with a modern UI,
